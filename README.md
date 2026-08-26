@@ -61,7 +61,3 @@ Software developer and reverse engineer. I work on binary analysis, systems inte
 </div>
 
 ---
-
-<div align="center">
-<sub>Always learning. Always reversing.</sub>
-</div>
